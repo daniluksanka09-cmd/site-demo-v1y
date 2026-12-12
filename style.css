@@ -1,0 +1,38 @@
+body {
+    font-family:sans-serif;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: rgb(60, 255, 0);
+
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgb(0, 153, 255);
+    padding: 15px;
+    border-radius: 8px;
+
+}
+
+nav {
+    text-decoration: none;
+    background: rgb(0, 255, 200);
+    color: rgb(0, 195, 255);
+    padding: 8px 14px;
+    border-radius: 5px;
+    margin-left: 5px;
+
+}
+
+section {
+    background: rgb(0, 255, 200);
+        padding: 20px;
+        margin-top: 20px;
+        border-radius: 8px;
+}
+ .items-list {
+     display: flex;
+ }
